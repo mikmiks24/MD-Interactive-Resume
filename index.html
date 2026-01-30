@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Journey: Mikaela Del Monte</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div id="fade-layer"></div>
+        <img id="bg-layer" src="" alt="Background">
+        <div id="click-zone" onclick="interactWithZone()"></div>
+        <img id="parked-vehicle" src="" alt="Waiting Vehicle">
+        
+        <div id="player">
+            <img id="player-sprite" src="character.png">
+        </div>
+
+        <div id="modal-home" class="modal hidden" onclick="closeModal()">
+            <div class="modal-content">
+                <h2>PLAYER PROFILE</h2>
+                <hr>
+                <p><strong>NAME:</strong> Mikaela Del Monte</p>
+                <p><strong>Career:</strong> Software Engineering</p>
+                <br>
+                <p><strong>CAREER OBJECTIVE:</strong></p>
+                <p>Highly motivated Computer Engineering student seeking to leverage technical expertise in software and hardware development.</p>
+                <p class="blink-text">SPACE or CLICK to continue</p>
+            </div>
+        </div>
+
+<div id="modal-school" class="modal hidden" onclick="handleModalNavigation()">
+            <div class="modal-content">
+                <h2>ACADEMIC LOGS (PAGE 1)</h2>
+                <hr>
+                <p><strong>COLLEGE:</strong></p>
+                <p>PUP Parañaque Campus (2027)</p>
+                <p>Bachelor of Science in Computer Engineering</p>
+                <br>
+                <p><strong>SENIOR HIGH SCHOOL:</strong></p>
+                <p>Las Piñas National High School (2023)</p>
+                <p>STEM Strand | GWA: 95% (High Honor)]</p>
+                <p class="blink-text">SPACE or CLICK for Page 2</p>
+            </div>
+        </div>
+
+        <div id="modal-school-p2" class="modal hidden" onclick="closeModal()">
+            <div class="modal-content">
+                <h2>ACADEMIC LOGS (PAGE 2)</h2>
+                <hr>
+                <p><strong>ACHIEVEMENTS:</strong></p>
+                <p>- 2023 DOST Scholar</p>
+                <p>- Consistent President Lister</p>
+                <p>- 1st Placer, Basic Statistic Quiz Bee</p>
+                <br>
+                <p><strong>LEADERSHIP:</strong></p>
+                <p>- Proclamation Committee Head, SC-COMELEC </p>
+                <p>- Secretary, Student Council-COMELEC</p>
+                <p>- Class Mayor, BSCPE 3-1</p>
+                <p class="blink-text">SPACE or CLICK to continue</p>
+            </div>
+        </div>
+
+        <div id="modal-cafe" class="modal hidden" onclick="closeModal()">
+            <div class="modal-content">
+                <h2>ENERGY RESTORED</h2>
+                <hr>
+                <p><strong>FREE TIME & INTERESTS:</strong></p>
+                <p>Focused on WEB/GAME Development, programming, and math.</p>
+                <br>
+                <p><strong>HOBBIES:</strong></p>
+                <p>- LEGO Building & Puzzles</p>
+                <p>- Video Games</p>
+                <br>
+                <p><em>"Coffee fuels my pursuit of Engineering."</em></p>
+                <p class="blink-text">SPACE or CLICK to walk</p>
+            </div>
+        </div>
+
+        <div id="modal-skills" class="modal hidden" onclick="handleModalNavigation()">
+            <div class="modal-content">
+                <h2>SKILL TREE (P1)</h2>
+                <hr>
+                <p><strong>TECHNICAL:</strong></p>
+                <p>·Python</p>
+                <p>·HTML</p>
+                <p>·CSS</p>
+                <p>·JavaScript</p>
+                <p>·R Programming</p>
+                <p>·AutoCAD</p>
+                <p>·Microsoft Office</p>
+                <p class="blink-text">SPACE or CLICK for Page 2</p>
+            </div>
+        </div>
+
+        <div id="modal-skills-p2" class="modal hidden" onclick="handleModalNavigation()">
+            <div class="modal-content">
+                <h2>SKILL TREE (P2)</h2>
+                <hr>
+                <div class="skill-entry">
+                    <p>• Attention to Detail</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 59%;"></div></div>
+                </div>
+                <div class="skill-entry">
+                    <p>• Quick to Adapt</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-entry">
+                    <p>• Problem Solving</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 68%;"></div></div>
+                </div>
+                <p class="blink-text">Arriving at Work... (SPACE/CLICK)</p>
+            </div>
+        </div>
+
+        <div id="modal-work" class="modal hidden">
+            <div class="modal-content">
+                <h2>WORK HISTORY</h2>
+                <hr>
+                <p><strong>CARDINAL HEALTH:</strong> IT Intern</p>
+                <p><strong>INVEST AND OWN REALTY:</strong> Engr Intern</p>
+                <br>
+                <div class="contact-details">
+                    <p>mikaeladelmonte@gmail.com</p>
+                </div>
+                <h3 style="color: red; text-align: center;">HIRE MIKAELA?</h3>
+                <div class="social-container">
+                    <a href="https://www.linkedin.com/in/mikaela-del-monte-2885333a9" target="_blank" rel="noopener noreferrer" class="social-icon"><img src="linkedin.svg" alt="LI"></a>
+                    <a href="https://web.facebook.com/mikaela.delmonte.50" target="_blank" rel="noopener noreferrer" class="social-icon"><img src="fb.svg" alt="FB"></a>
+                    <a href="mailto:mikaeladelmonte@gmail.com" class="social-icon"><img src="gmail.jpg" alt="Email"></a>
+                </div>
+                <p class="blink-text" onclick="closeGame()" style="cursor:pointer">FINISH JOURNEY</p>
+            </div>
+        </div>
+
+        <div id="modal-restart" class="modal hidden">
+            <div class="modal-content" style="text-align: center;">
+                <h2>THE END</h2>
+                <hr>
+                <p>Thanks for playing!</p>
+                <button onclick="location.reload()" class="restart-btn">RESTART GAME</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
